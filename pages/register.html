@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign up - Trello User Management</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../assets/fonts/fonts.css">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="auth-page" data-page="register">
+  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+  <main class="auth-card">
+    <h1 class="auth-logo">Trello</h1>
+    <h2 class="auth-heading">Please sign up</h2>
+
+    <form id="registerForm" novalidate>
+      <div class="auth-input-stack">
+        <input
+          type="email"
+          id="emailInput"
+          name="email"
+          class="auth-input"
+          placeholder="Email address"
+          autocomplete="email"
+          aria-label="Email address"
+        >
+        <input
+          type="text"
+          id="usernameInput"
+          name="username"
+          class="auth-input"
+          placeholder="Username"
+          autocomplete="username"
+          aria-label="Username"
+        >
+        <input
+          type="password"
+          id="passwordInput"
+          name="password"
+          class="auth-input"
+          placeholder="Password"
+          autocomplete="new-password"
+          aria-label="Password"
+        >
+      </div>
+
+      <p class="auth-switch">
+        Already have an account, <a href="./login.html" class="auth-link">click here !</a>
+      </p>
+
+      <button type="submit" class="btn-primary">Sign up</button>
+    </form>
+
+    <div id="sharedFooterHost"></div>
+  </main>
+
+  <script src="../js/utils.js"></script>
+  <script src="../js/script.js"></script>
+</body>
+</html>
